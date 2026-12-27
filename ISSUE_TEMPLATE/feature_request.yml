@@ -1,0 +1,50 @@
+name: 💡 Feature or feedback
+description: Share an idea for ClipTandem or the website
+title: "[Idea] "
+labels: ["enhancement"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Have an idea for ClipTandem? We'd love to hear it. For open-ended conversation, [Discussions](https://github.com/ClipTandem/.github/discussions) is often the best place.
+  - type: textarea
+    id: problem
+    attributes:
+      label: What problem would this solve?
+      description: Tell us about your workflow as a creator and where it hurts today.
+    validations:
+      required: true
+  - type: textarea
+    id: idea
+    attributes:
+      label: Your idea
+      description: Describe the feature or change you have in mind.
+    validations:
+      required: true
+  - type: dropdown
+    id: area
+    attributes:
+      label: Area
+      options:
+        - AI clipping
+        - Video editing
+        - Captions
+        - Audio
+        - Export & sharing
+        - Desktop experience
+        - Website
+        - Something else
+    validations:
+      required: true
+  - type: textarea
+    id: alternatives
+    attributes:
+      label: Alternatives you've considered
+      description: Optional — other tools or workarounds you use today.
+  - type: checkboxes
+    id: checks
+    attributes:
+      label: Checklist
+      options:
+        - label: I searched existing issues and discussions first.
+          required: true

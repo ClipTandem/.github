@@ -1,0 +1,56 @@
+name: 🌐 Website issue
+description: Report a problem with the ClipTandem website (cliptandem.github.io)
+title: "[Website] "
+labels: ["website", "bug"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Thanks for helping improve the ClipTandem website! Please **do not** include passwords, tokens, or other private information.
+  - type: input
+    id: page
+    attributes:
+      label: Page URL
+      description: Which page did you see the problem on?
+      placeholder: https://cliptandem.github.io/
+    validations:
+      required: true
+  - type: textarea
+    id: what-happened
+    attributes:
+      label: What happened?
+      description: Describe the issue and what you expected instead.
+    validations:
+      required: true
+  - type: textarea
+    id: steps
+    attributes:
+      label: Steps to reproduce
+      placeholder: |
+        1. Go to ...
+        2. Click on ...
+        3. See ...
+  - type: input
+    id: environment
+    attributes:
+      label: Browser & device
+      placeholder: e.g. Chrome 126 on Windows 11, or Safari on iPhone 15
+  - type: dropdown
+    id: severity
+    attributes:
+      label: Severity
+      options:
+        - Minor (typo, polish)
+        - Moderate (something is broken but usable)
+        - Major (page unusable or content wrong)
+    validations:
+      required: true
+  - type: checkboxes
+    id: checks
+    attributes:
+      label: Checklist
+      options:
+        - label: I searched existing issues and discussions first.
+          required: true
+        - label: I have not included any secrets or personal data.
+          required: true

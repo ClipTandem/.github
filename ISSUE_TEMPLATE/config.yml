@@ -1,0 +1,8 @@
+blank_issues_enabled: true
+contact_links:
+  - name: 💬 Questions, ideas & feedback
+    url: https://github.com/ClipTandem/.github/discussions
+    about: Chat with the ClipTandem team and other creators in Discussions.
+  - name: 🔒 Report a security vulnerability
+    url: https://github.com/ClipTandem/.github/security/policy
+    about: Please report security issues privately — never in a public issue.
